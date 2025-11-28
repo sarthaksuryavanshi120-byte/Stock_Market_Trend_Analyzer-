@@ -1,0 +1,25 @@
+body {
+    background: #f5f7fa;
+    font-family: "Inter", sans-serif;
+}
+
+h1 {
+    letter-spacing: 1px;
+}
+
+.card {
+    border-radius: 15px;
+}
+
+.list-group-item {
+    border: none;
+    background: #f8f9fa;
+}
+
+.btn-success {
+    background: #16a34a;
+    border: none;
+}
+.btn-success:hover {
+    background: #15803d;
+}
